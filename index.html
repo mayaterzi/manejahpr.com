@@ -491,9 +491,9 @@
 .client-card img {
   display: block;
   width: auto;
-  max-width: 90%;
+  max-width: min(70%, 200px);
   height: auto;
-  max-height: 115px;
+  max-height: 90px;
   object-fit: contain;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
@@ -823,7 +823,8 @@
 }
 
 .client-card img {
-  max-height: 80px;
+  max-width: 85%;
+  max-height: 55px;
 }
 
 #testimonies {
