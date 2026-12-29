@@ -466,7 +466,7 @@
 
 .clients-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 2px;
   margin-bottom: 4.5rem;
 }
@@ -814,7 +814,16 @@
 }
 
 .clients-grid {
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.client-card {
+  height: 100px;
+  padding: 0.5rem;
+}
+
+.client-card img {
+  max-height: 80px;
 }
 
 #testimonies {
@@ -1002,6 +1011,10 @@
 
   <div class="client-card reveal">
     <img src="ll.png" alt="Layered Life">
+  </div>
+
+  <div class="client-card reveal">
+    <img src="el.png" alt="Eleven Interiors">
   </div>
 
 </div>
@@ -1227,7 +1240,7 @@
   });
 
   document.querySelectorAll('.clients-grid .client-card').forEach((el, i) => {
-    el.style.transitionDelay = `${(i % 4) * 0.08}s`;
+    el.style.transitionDelay = `${(i % 3) * 0.08}s`;
   });
 </script>
 
